@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+.agents/skills/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime data and uploaded user files
+data/*.db
+data/*.db-*
+uploads/*
+!uploads/.gitkeep
+
+# Tool and package caches
+node_modules/
+.pytest_cache/
